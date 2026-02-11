@@ -16,8 +16,8 @@ export default function Dashboard() {
           </Avatar>
         </div>
         <div>
-          <h1 className="text-4xl font-heading font-bold text-white mb-1">Welcome back, Jordan</h1>
-          <p className="text-gray-400">Semi-Pro Athlete • San Francisco, CA</p>
+          <h1 className="text-4xl font-heading font-bold text-white mb-1">Welcome back, Satvik</h1>
+          <p className="text-gray-400">Semi-Pro Athlete • Mumbai, India</p>
         </div>
         
         <div className="flex-1" />
