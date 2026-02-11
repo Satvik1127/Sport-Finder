@@ -39,6 +39,8 @@ export default function Organizer() {
                       <SelectValue placeholder="Select sport" />
                     </SelectTrigger>
                     <SelectContent>
+                      <SelectItem value="cricket">Cricket</SelectItem>
+                      <SelectItem value="kabaddi">Kabaddi</SelectItem>
                       <SelectItem value="soccer">Soccer</SelectItem>
                       <SelectItem value="basketball">Basketball</SelectItem>
                       <SelectItem value="tennis">Tennis</SelectItem>
@@ -56,8 +58,8 @@ export default function Organizer() {
                   </div>
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="fee" className="text-gray-300">Entry Fee ($)</Label>
-                  <Input id="fee" placeholder="50.00" className="bg-black/20 border-white/10 text-white" />
+                  <Label htmlFor="fee" className="text-gray-300">Entry Fee (₹)</Label>
+                  <Input id="fee" placeholder="500.00" className="bg-black/20 border-white/10 text-white" />
                 </div>
               </div>
 
@@ -92,7 +94,7 @@ export default function Organizer() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-gray-400">Revenue</span>
-                <span className="text-2xl font-bold text-emerald-400">$2,400</span>
+                <span className="text-2xl font-bold text-emerald-400">₹2,40,000</span>
               </div>
             </CardContent>
           </Card>
